@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+   <head>
+      <title>Products</title>
+
+      <link href="bootstrap.css" rel="stylesheet" />
+   </head>
+
+   <body>
+      <div class="container py-5">
+         <h2 class="text-center text-primary mb-5">Our Products</h2>
+
+         <div class="row" id="productsContainer"></div>
+      </div>
+
+      <script>
+         const products = [
+            {
+               img: "pic1.jpeg",
+               name: "Product 1",
+               stock: 25,
+               price: 10000
+            },
+
+            {
+               img: "pic2.jpeg",
+               name: "Product 2",
+               stock: 40,
+               price: 30000
+            },
+
+            {
+               img: "pic3.jpeg",
+               name: "Product 3",
+               stock: 20,
+               price: 20000
+            },
+
+            {
+               img: "pic1.jpeg",
+               name: "Product 4",
+               stock: 25,
+               price: 10000
+            },
+
+            {
+               img: "pic2.jpeg",
+               name: "Product 5",
+               stock: 40,
+               price: 30000
+            },
+
+            {
+               img: "pic3.jpeg",
+               name: "Product 6",
+               stock: 20,
+               price: 20000
+            },
+
+            {
+               img: "pic1.jpeg",
+               name: "Product 7",
+               stock: 20,
+               price: 20000
+            },
+
+            {
+               img: "pic2.jpeg",
+               name: "Product 8",
+               stock: 20,
+               price: 20000
+            }
+         ];
+
+         const container = document.getElementById("productsContainer");
+
+         products.forEach((product) => {
+            container.innerHTML += `
+
+<div class="col-md-3 mb-4">
+
+<div class="card">
+
+<div class="row g-0">
+
+<div class="col-4">
+
+<img src="${product.img}" class="img-fluid rounded-start">
+
+</div>
+
+<div class="col-8">
+
+<div class="card-body">
+
+<h6>${product.name}</h6>
+
+<p class="text-success mb-1">Price: $${product.price}</p>
+
+<small class="text-muted">Stock: ${product.stock}</small>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+         });
+      </script>
+   </body>
+</html>

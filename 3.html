@@ -1,0 +1,167 @@
+<!doctype html>
+<html>
+   <head>
+      <title>Registration</title>
+
+      <link href="bootstrap.css" rel="stylesheet" />
+   </head>
+
+   <body data-bs-spy="scroll">
+      <div class="container py-5">
+         <!-- CARD WITH TABS -->
+
+         <div class="card">
+            <div class="card-header">
+               <ul class="nav nav-tabs card-header-tabs">
+                  <li class="nav-item">
+                     <a class="nav-link active">Register</a>
+                  </li>
+
+                  <li class="nav-item">
+                     <a class="nav-link">Login</a>
+                  </li>
+               </ul>
+            </div>
+
+            <div class="card-body">
+               <form id="form">
+                  <div class="mb-3">
+                     <label class="form-label">Name</label>
+
+                     <input type="text" class="form-control" id="name" required />
+
+                     <div class="invalid-feedback">Please enter your name</div>
+                  </div>
+
+                  <div class="mb-3">
+                     <label class="form-label">Email</label>
+
+                     <input type="email" class="form-control" id="email" required />
+
+                     <div class="invalid-feedback">Please enter valid email</div>
+                  </div>
+
+                  <div class="mb-3">
+                     <label class="form-label">Password</label>
+
+                     <input type="password" class="form-control" id="password" required />
+
+                     <div class="invalid-feedback">Password required</div>
+                  </div>
+
+                  <button class="btn btn-primary" type="submit">
+                     <span id="spinner" class="spinner-border spinner-border-sm d-none"></span>
+
+                     Register
+                  </button>
+               </form>
+            </div>
+         </div>
+
+         <!-- DROPDOWN -->
+
+         <div class="dropdown mt-5">
+            <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">
+               Menu
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end">
+               <li><a class="dropdown-item">Profile</a></li>
+
+               <li><a class="dropdown-item">Settings</a></li>
+
+               <li><a class="dropdown-item">Logout</a></li>
+            </ul>
+         </div>
+
+         <div class="container p-3">
+            <div class="carousel slide" id="myCarousel">
+               <!-- carousel Inner -> carousel items from index 0 -->
+               <div class="carousel-inner">
+                  <div class="carousel-item active">
+                     <img src="pic2.jpeg" class="d-block w-100" alt="" />
+                     <div class="carousel-caption">
+                        <h2>Title</h2>
+                        <p>
+                           Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint corrupti
+                           assumenda eligendi laudantium nihil consequuntur ipsum aperiam non
+                           tempora debitis blanditiis necessitatibus accusamus aliquam dolore minus
+                           dignissimos suscipit, dolorem soluta.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="carousel-item">
+                     <img src="pic1.jpeg" class="d-block w-100" alt="" />
+                     <div class="carousel-caption">
+                        <h2>Title</h2>
+                        <p>
+                           Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint corrupti
+                           assumenda eligendi laudantium nihil consequuntur ipsum aperiam non
+                           tempora debitis blanditiis necessitatibus accusamus aliquam dolore minus
+                           dignissimos suscipit, dolorem soluta.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="carousel-item">
+                     <img src="pic2.jpeg" class="d-block w-100" alt="" />
+                     <div class="carousel-caption">
+                        <h2>Title</h2>
+                        <p>
+                           Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint corrupti
+                           assumenda eligendi laudantium nihil consequuntur ipsum aperiam non
+                           tempora debitis blanditiis necessitatibus accusamus aliquam dolore minus
+                           dignissimos suscipit, dolorem soluta.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="carousel-item">
+                     <img src="pic3.jpeg" class="d-block w-100" alt="" />
+                     <div class="carousel-caption">
+                        <h2>Title</h2>
+                        <p>
+                           Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint corrupti
+                           assumenda eligendi laudantium nihil consequuntur ipsum aperiam non
+                           tempora debitis blanditiis necessitatibus accusamus aliquam dolore minus
+                           dignissimos suscipit, dolorem soluta.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+
+               <!-- carousel indecators-->
+               <div class="carousel-indicators">
+                  <button
+                     type="button"
+                     class="active"
+                     data-bs-target="#myCarousel"
+                     data-bs-slide-to="0"
+                  ></button>
+                  <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+                  <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
+                  <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="3"></button>
+               </div>
+               <!-- carousel Controls -->
+               <button
+                  type="button"
+                  class="carousel-control-prev"
+                  data-bs-target="#myCarousel"
+                  data-bs-slide="prev"
+               >
+                  <span class="carousel-control-prev-icon"></span>
+                  <span class="visually-hidden">Previous</span>
+               </button>
+               <button
+                  type="button"
+                  class="carousel-control-next"
+                  data-bs-target="#myCarousel"
+                  data-bs-slide="next"
+               >
+                  <span class="carousel-control-next-icon"></span>
+                  <span class="visually-hidden">Next</span>
+               </button>
+            </div>
+         </div>
+      </div>
+      <script src="bootstrap.bundle.js"></script>
+   </body>
+</html>
